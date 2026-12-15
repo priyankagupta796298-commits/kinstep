@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Kinstep</title>
+<meta name="claude:search" content="The About Us page of KINSTEP, a premium footwear brand. Visitors read the brand story, meet founder Priyanka Gupta with her 6 years of footwear experience and 1,500 satisfied customers, then the mission, vision, core values, a side-by-side comparison with ordinary shoes and the brand promise, then go to the collection. It is a minimal editorial page in sage, lime and mint green with large serif headlines, illustrated sneakers and loafers, and gentle motion, like a luxury shoe label's brand page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2394AE89'/%3E%3Cellipse cx='32' cy='36' rx='10' ry='16' fill='%232f4a2b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#D5FFD9,#121a12);--ink:light-dark(#16240f,#eaf5e4);--mute:light-dark(#3f5139,#b3c4ab);--beige:light-dark(#BEEDAA,#1c2a1c);--card:light-dark(#ffffff,#1a241a);--line:light-dark(#9fc19a,#2e3f2c);--black:#2f4a2b;--sand:#C0DA74;--tan:light-dark(#2f4a2b,#C0DA74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.7 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,6.4vw,5.2rem);font-weight:400}
+h2{font-size:clamp(2rem,4.4vw,3.3rem);font-weight:400}
+h3{font-size:1.35rem}
+p{margin:0 0 1.1em;max-width:60ch}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+.band{padding-block:clamp(56px,9vw,128px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.kicker{font-size:.95rem;font-weight:600;color:var(--mute);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:36px;height:1px;background:currentColor}
+.lead{font-size:clamp(1.12rem,1.6vw,1.3rem);color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid currentColor;transition:transform .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.light{background:#C0DA74;color:#16240f;border-color:#C0DA74}
+.btn svg{width:18px;height:18px}
+
+nav.top{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px);color:#16240f;transition:background .35s,color .35s,box-shadow .35s}
+nav.top.solid{background:var(--bg);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+nav.top .logo{height:38px;width:auto;color:inherit}
+nav.top .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav.top .links a{text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px;white-space:nowrap}
+nav.top .links a:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+nav.top .shop{margin-left:6px;min-height:44px;padding:0 20px}
+@media (max-width:720px){nav.top .links a:not(.shop){display:none}}
+
+.hero{position:relative;min-height:100svh;background:#94AE89;color:#16240f;display:grid;align-items:center;overflow:hidden;padding-top:96px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;width:100%}
+.hero p{color:#1f3119}
+.hero .tag{font-family:Fraunces,serif;font-style:italic;font-size:clamp(1.3rem,2.2vw,1.7rem);color:#2f4a2b;margin-bottom:28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.ph{position:relative;margin:0}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.hero .ph{aspect-ratio:7/5}
+.float{animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.scrollcue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:.85rem;color:#2f4a2b;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none}
+.scrollcue span{width:1px;height:36px;background:linear-gradient(#2f4a2b,transparent);animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero{min-height:auto;padding-bottom:72px}.scrollcue{display:none}}
+
+.marquee{background:#C0DA74;color:#16240f;overflow:hidden;padding:18px 0;font-family:Fraunces,serif;font-size:clamp(1.3rem,2.4vw,1.9rem)}
+.marquee .track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marquee span{padding:0 28px;white-space:nowrap;display:flex;align-items:center;gap:56px}
+.marquee span::after{content:"";width:8px;height:8px;border-radius:50%;background:#2f4a2b}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.story .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
+.story .ph{aspect-ratio:4/5;border-radius:28px;background:var(--beige);overflow:hidden}
+.story .ph svg{width:100%;height:100%}
+.sig{font-family:Fraunces,serif;font-style:italic;font-size:1.25rem;margin-top:8px}
+@media (max-width:860px){.story .wrap{grid-template-columns:minmax(0,1fr)}.story .ph{aspect-ratio:5/4}}
+
+.founder .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.portrait{aspect-ratio:4/5;border-radius:28px;background:#94AE89;overflow:hidden;display:grid;place-items:center}
+.portrait .mono{font-family:Fraunces,Georgia,serif;font-size:clamp(5rem,12vw,9rem);color:#2f4a2b;line-height:1}
+.portrait svg{position:absolute;right:6%;bottom:6%;width:18%;height:auto;z-index:2;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
+.portrait img{object-position:50% 18%}
+.role{font-weight:700;color:var(--mute);margin-top:-6px;margin-bottom:24px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.stats div{border-top:2px solid var(--ink);padding-top:16px}
+.stats b{display:block;font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(3rem,6vw,4.6rem);line-height:1}
+.stats span{color:var(--mute);font-weight:600}
+.proof{margin-top:28px;font-weight:600;font-size:.98rem;display:flex;align-items:center;gap:10px}
+.proof::before{content:"";width:10px;height:10px;border-radius:50%;background:#C0DA74;box-shadow:0 0 0 3px #2f4a2b}
+@media (max-width:860px){.founder .wrap{grid-template-columns:minmax(0,1fr)}.portrait{aspect-ratio:5/4}}
+
+.mv{background:var(--beige)}
+.mv .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.mv article{background:var(--card);border-radius:28px;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column}
+.mv h3{font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:400;margin-bottom:20px}
+.mv .lbl{font-weight:700;color:var(--mute);padding-bottom:40px}
+.mv article p:last-child{margin:0}
+@media (max-width:760px){.mv .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.values .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(32px,5vw,64px)}
+.values .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.values .v{padding:34px 28px 34px 0;border-bottom:1px solid var(--line)}
+.values .v:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.values .v svg{width:34px;height:34px;color:var(--tan);margin-bottom:20px}
+.values .v p{color:var(--mute);margin:0}
+@media (max-width:860px){.values .head{grid-template-columns:minmax(0,1fr)}.values .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.values .v:not(:nth-child(3n+1)){padding-left:0;border-left:0}.values .v:nth-child(even){padding-left:24px;border-left:1px solid var(--line)}}
+@media (max-width:540px){.values .grid{grid-template-columns:minmax(0,1fr)}.values .v:nth-child(even){padding-left:0;border-left:0}}
+
+.why{background:#A8BCA1;color:#16240f}
+.why .lead{color:#1f3119}
+.why .wrap>.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:40px}
+.cmp{border-radius:28px;overflow:hidden;border:1px solid #8fa287;background:#ffffff}
+.cmp .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,1.6fr);border-top:1px solid #c9d6c4}
+.cmp .row:first-child{border-top:0}
+.cmp .row>div{padding:20px 24px}
+.cmp .hd{font-family:Fraunces,serif;font-size:1.25rem}
+.cmp .hd div:last-child{background:#2f4a2b;color:#fff}
+.cmp .row:not(.hd) div:first-child{font-weight:700;color:#2f4a2b}
+.cmp .row:not(.hd) div:nth-child(2){color:#5b6857;text-decoration:line-through;text-decoration-color:#8a9985}
+.cmp .row:not(.hd) div:last-child{background:#D5FFD9;font-weight:700}
+@media (max-width:700px){.why .wrap>.top{grid-template-columns:minmax(0,1fr)}.cmp .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cmp .row div:first-child{grid-column:1/-1;padding-bottom:0}.cmp .hd div:first-child{display:none}.cmp .row>div{padding:14px 16px}}
+.anat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:clamp(48px,7vw,96px)}
+.anat ol{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.anat li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px}
+.anat li i{font-style:normal;width:30px;height:30px;border-radius:50%;background:#C0DA74;color:#16240f;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.anat li b{display:block;font-size:1.08rem}
+.anat li span{color:#1f3119}
+@media (max-width:860px){.anat{grid-template-columns:minmax(0,1fr)}}
+
+.promise{text-align:center}
+.promise .wrap{max-width:980px}
+.promise blockquote{margin:0;font-family:Fraunces,serif;font-weight:400;font-size:clamp(1.9rem,4.4vw,3.4rem);line-height:1.15}
+.promise .mark{width:56px;height:56px;margin:0 auto 32px}
+.promise p{margin:32px auto 0;color:var(--mute)}
+
+.cta{background:var(--beige)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center}
+.cta .ph{aspect-ratio:15/7}
+.cta .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+@media (max-width:860px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:#2f4a2b;color:#dcebd5}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer .logo{height:40px;width:auto;color:#fff}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+
+.rv{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.pre{transform:translateY(36px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float,.marquee .track,.scrollcue span{animation:none}.rv,.rv.pre{transition:none;transform:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="fp">
+      <path d="M0 -10 C6 -10 8 -3 7 4 C6 11 4 16 0 16 C-4 16 -6 11 -6 5 C-6 -3 -6 -10 0 -10 Z"/>
+      <circle cx="-4.5" cy="-14.5" r="2.6"/><circle cx="-0.5" cy="-16.8" r="2"/><circle cx="3" cy="-16" r="1.8"/><circle cx="5.8" cy="-13.6" r="1.6"/><circle cx="7.6" cy="-10.4" r="1.4"/>
+    </g>
+    <g id="mark">
+      <rect width="64" height="64" rx="16" fill="#94AE89"/>
+      <use href="#fp" fill="#2f4a2b" transform="translate(17 46) rotate(20) scale(.5)"/>
+      <use href="#fp" fill="#C0DA74" transform="translate(32 37) rotate(20) scale(.7)"/>
+      <use href="#fp" fill="#ffffff" transform="translate(48 27) rotate(20) scale(.9)"/>
+    </g>
+  </defs>
+</svg>
+
+<nav class="top" id="nav" aria-label="Main">
+  <a href="index.html" aria-label="KINSTEP home"><svg class="logo" viewBox="0 0 230 64" aria-hidden="true"><use href="#mark" style="color:#2a241e"/><text x="76" y="44" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="36" letter-spacing="-1" fill="currentColor">kinstep</text></svg></a>
+  <div class="links">
+    <a href="#story">Our story</a>
+    <a href="#founder">Founder</a>
+    <a href="#values">Values</a>
+    <a href="#why">Why Kinstep</a>
+    <a href="#promise">Our promise</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn shop" href="index.html#shop">Shop now</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero band" id="top">
+    <div class="wrap">
+      <div class="rv">
+        <div class="kicker" style="color:#2f4a2b">About KINSTEP</div>
+        <h1>Made for every step you take.</h1>
+        <p class="tag">Step in. Stand tall.</p>
+        <p class="lead" style="color:#1f3119">We design footwear that looks premium, feels effortless and is priced for real life, so you never have to choose between style and comfort again.</p>
+        <div class="ctas" style="margin-top:32px">
+          <a class="btn light" href="index.html#shop">Explore the collection <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn" href="#story">Read our story</a>
+        </div>
+        <p class="proof" style="color:#16240f">Trusted by 1,500 satisfied customers · Founded by Priyanka Gupta</p>
+      </div>
+      <figure class="ph float"><svg id="heroShoe" viewBox="0 0 620 440" role="img" aria-label="A premium white leather sneaker with a dark green heel under a soft glow"></svg><img src="images/hero.jpg" alt="KINSTEP sneaker" onerror="this.remove()"></figure>
+    </div>
+    <a class="scrollcue" href="#story">Scroll<span></span></a>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>Comfort</span><span>Quality</span><span>Innovation</span><span>Style</span><span>Care</span><span>Value</span>
+    <span>Comfort</span><span>Quality</span><span>Innovation</span><span>Style</span><span>Care</span><span>Value</span>
+  </div></div>
+
+  <section class="story band" id="story">
+    <div class="wrap">
+      <figure class="ph rv"><svg id="storyArt" viewBox="0 0 500 625" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A tan leather loafer resting on a stone plinth against a soft green wall"></svg><img src="images/story.jpg" alt="KINSTEP loafer on a plinth" onerror="this.remove()"></figure>
+      <div class="rv">
+        <div class="kicker">Our story</div>
+        <h2>It began with a simple question: why should you have to choose?</h2>
+        <p>Most of us have a pair we love to look at and a pair we can actually walk in. Shoes that turn heads by noon and hurt by evening. Comfortable shoes that never quite match the outfit. And the few pairs that do both, at prices that make you think twice.</p>
+        <p>KINSTEP was created to end that trade-off. We started with the things you feel before anyone sees them: a footbed shaped to your foot, a sole that bends where you bend, a lining that breathes. Then we built clean, confident design on top, the kind that works with jeans on a Saturday and a suit on a Monday.</p>
+        <p>"Kin" means the people closest to you. That's how we want our shoes to feel: familiar from the first step, dependable every day after. Our vision is simple. Every step you take should feel as good as it looks.</p>
+        <p class="sig">The KINSTEP team</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="founder band" id="founder" style="padding-top:0">
+    <div class="wrap">
+      <figure class="ph portrait rv"><span class="mono" aria-hidden="true">PG</span><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg><img src="images/founder.jpg" alt="Priyanka Gupta, founder of KINSTEP" onerror="this.remove()"></figure>
+      <div class="rv">
+        <div class="kicker">Meet our founder</div>
+        <h2>Priyanka Gupta</h2>
+        <p class="role">Founder, KINSTEP</p>
+        <p>Priyanka Gupta founded KINSTEP on a simple belief: everyone deserves shoes that look premium and feel comfortable, without paying a premium price for them.</p>
+        <p>With 6 years of experience in footwear, she knows what makes a pair worth wearing, from the materials and the fit to how a shoe still feels at the end of a long day. That experience sets the standard for every KINSTEP collection: comfort, quality and style she would be proud to wear herself.</p>
+        <div class="stats">
+          <div><b>6</b><span>years of footwear experience</span></div>
+          <div><b>1,500</b><span>satisfied customers</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mv band">
+    <div class="wrap">
+      <article class="rv">
+        <div class="lbl">Our mission</div>
+        <h3>Great shoes shouldn't be a luxury.</h3>
+        <p>Our mission is to make fashionable, comfortable and durable footwear that everyone can reach. We choose materials that last, construction that holds its shape, and designs that stay relevant beyond a single season, then price them honestly, so a premium pair becomes an everyday pair.</p>
+      </article>
+      <article class="rv">
+        <div class="lbl">Our vision</div>
+        <h3>The first name you trust for every step.</h3>
+        <p>We want KINSTEP to be the brand people recognise across a room and recommend without hesitating: the pair you buy again, the one you gift to family, the name that comes to mind first when someone asks where you got your shoes.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="values band" id="values">
+    <div class="wrap">
+      <div class="head rv">
+        <div><div class="kicker">Core values</div><h2 style="margin:0">What we stand on.</h2></div>
+        <p class="lead" style="margin:0">Six principles shape every pair, from the first sketch to the box it arrives in.</p>
+      </div>
+      <div class="grid" id="valueGrid"></div>
+    </div>
+  </section>
+
+  <section class="why band" id="why">
+    <div class="wrap">
+      <div class="top rv">
+        <div><div class="kicker" style="color:#2f4a2b">Why choose KINSTEP</div><h2 style="margin:0">Not just another pair of shoes.</h2></div>
+        <p class="lead" style="margin:0">Ordinary footwear cuts corners where you can't see them. We put the effort exactly there.</p>
+      </div>
+      <div class="cmp rv" role="table" aria-label="Ordinary footwear compared with KINSTEP">
+        <div class="row hd" role="row"><div role="columnheader"></div><div role="columnheader">Ordinary pair</div><div role="columnheader">A KINSTEP pair</div></div>
+        <div id="cmpRows"></div>
+      </div>
+      <div class="anat">
+        <figure class="ph rv"><svg id="anatShoe" viewBox="0 0 620 360" role="img" aria-label="Cutaway view of a KINSTEP sneaker with five numbered features"></svg></figure>
+        <ol class="rv">
+          <li><i>1</i><div><b>Padded collar</b><span>Soft around the ankle, no rubbing.</span></div></li>
+          <li><i>2</i><div><b>Breathable lining</b><span>Keeps feet cool and fresh through long days.</span></div></li>
+          <li><i>3</i><div><b>Contoured footbed</b><span>Cushioning that supports the arch from the first wear.</span></div></li>
+          <li><i>4</i><div><b>Stitched construction</b><span>Upper and sole stitched together, not only glued.</span></div></li>
+          <li><i>5</i><div><b>Grip outsole</b><span>Flexible rubber that holds on city streets and smooth floors.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise band" id="promise">
+    <div class="wrap rv">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" style="color:var(--ink)"><use href="#mark"/></svg>
+      <blockquote>Wherever today takes you, to the interview, the wedding, the long walk home, we promise to carry you there in comfort, and to make you feel like you belong in every room you walk into.</blockquote>
+      <p>That's the KINSTEP promise. Every pair, every size, every step.</p>
+    </div>
+  </section>
+
+  <section class="cta band">
+    <div class="wrap">
+      <figure class="ph rv"><svg id="ctaArt" viewBox="0 80 600 280" role="img" aria-label="A black sneaker and a tan loafer side by side"></svg><img src="images/collection.jpg" alt="KINSTEP collection" onerror="this.remove()"></figure>
+      <div class="rv">
+        <div class="kicker">The collection</div>
+        <h2>Your next favourite pair is waiting.</h2>
+        <p class="lead">Sneakers, loafers, heels, sandals and boots for men and women, made to look sharp and feel even better.</p>
+        <div class="ctas">
+          <a class="btn fill" href="index.html#shop">Shop the collection <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn" href="index.html#fit">Find your size</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="padding-block:48px">
+  <div class="wrap">
+    <a href="index.html" aria-label="KINSTEP home"><svg class="logo" viewBox="0 0 230 64" aria-hidden="true"><use href="#mark" style="color:#2a241e"/><text x="76" y="44" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="36" letter-spacing="-1" fill="currentColor">kinstep</text></svg></a>
+    <nav aria-label="Footer"><a href="index.html#shop">Shop</a><a href="index.html#fit">Size guide</a><a href="index.html#faq">FAQ</a><a href="#story">About</a><a href="contact.html">Contact</a></nav>
+    <span>© 2026 KINSTEP</span>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+
+const sneaker=o=>`
+<path d="M60 222 C60 240 72 250 96 250 L520 250 C548 250 562 238 560 222 Z" fill="${o.out}"/>
+<path d="M58 196 L560 196 C566 206 564 222 556 226 L66 226 C56 222 54 206 58 196 Z" fill="${o.mid}"/>
+<path d="M70 214 L548 214" stroke="#000" stroke-opacity=".1" stroke-width="2"/>
+<path d="M70 200 C64 160 70 120 96 98 C112 86 136 84 160 86 L230 90 C250 92 262 104 276 118 C300 140 330 150 370 158 C430 170 500 176 536 190 C552 196 560 200 560 200 Z" fill="${o.up}"/>
+<path d="M70 200 C64 170 70 140 86 118 L560 200 Z" fill="#000" fill-opacity=".07"/>
+<path d="M430 168 C480 174 520 180 540 192 C552 198 558 200 560 200 L442 200 C430 190 426 178 430 168 Z" fill="${o.toe}"/>
+<path d="M200 92 L232 92 C252 94 264 106 278 120 C300 142 326 152 360 160 L340 178 C300 170 268 152 244 132 C226 116 214 104 200 92 Z" fill="${o.panel}"/>
+<path d="M70 200 C64 160 70 120 96 98 C104 92 112 90 120 90 C112 120 114 170 134 200 Z" fill="${o.heel}"/>
+<path d="M120 90 C140 80 176 80 204 90" stroke="${o.heel}" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M120 94 C114 124 116 168 136 196 M432 172 C428 182 432 192 442 198 M78 192 L552 194" stroke="${o.stitch}" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+<path d="M236 104 L222 120 M258 118 L244 136 M282 134 L268 152 M308 146 L296 164 M334 154 L324 172" stroke="${o.lace}" stroke-width="5" stroke-linecap="round"/>
+<path d="M104 110 C134 96 172 96 204 102" stroke="#fff" stroke-opacity=".3" stroke-width="3" fill="none"/>
+<g fill="${o.heel}" opacity=".85"><use href="#fp" transform="translate(206 170) rotate(70) scale(.32)"/><use href="#fp" transform="translate(222 166) rotate(70) scale(.4)"/><use href="#fp" transform="translate(242 162) rotate(70) scale(.48)"/></g>`;
+
+const loafer=o=>`
+<path d="M62 208 L562 210 C566 222 560 230 548 230 L214 230 L210 242 L72 242 C60 242 58 222 62 208 Z" fill="${o.sole}"/>
+<path d="M66 212 C62 186 74 168 104 164 L330 162 C420 164 500 176 540 196 C552 202 558 208 560 214 Z" fill="${o.up}"/>
+<path d="M66 212 C64 196 68 184 80 176 L560 214 Z" fill="#000" fill-opacity=".1"/>
+<path d="M108 170 C160 160 250 160 304 166" stroke="#000" stroke-opacity=".35" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M300 166 L362 168 L364 188 L298 186 Z" fill="#000" fill-opacity=".22"/>
+<path d="M362 170 C420 172 470 184 504 200 M90 204 L548 212" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+<path d="M110 176 C170 168 240 168 290 172" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none"/>`;
+
+/* hero */
+$("#heroShoe").innerHTML=`
+<defs><radialGradient id="spot" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#D5FFD9" stop-opacity=".7"/><stop offset="1" stop-color="#94AE89" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="320" cy="210" rx="300" ry="210" fill="url(#spot)"/>
+<ellipse cx="320" cy="372" rx="250" ry="16" fill="#1f3119" opacity=".3"/>
+<g transform="translate(10 110)">${sneaker({up:"#f7fbf4",toe:"#ffffff",panel:"#D5FFD9",heel:"#2f4a2b",mid:"#ffffff",out:"#2f4a2b",lace:"#94AE89",stitch:"#94AE89"})}</g>`;
+
+/* story */
+$("#storyArt").innerHTML=`
+<rect width="500" height="625" fill="#BEEDAA"/>
+<rect x="0" y="0" width="500" height="420" fill="#D5FFD9"/>
+<circle cx="340" cy="150" r="120" fill="#C0DA74"/>
+<rect x="60" y="400" width="380" height="225" fill="#94AE89"/>
+<rect x="60" y="400" width="380" height="16" fill="#A8BCA1"/>
+<rect x="60" y="416" width="40" height="209" fill="#000" opacity=".06"/>
+<ellipse cx="250" cy="402" rx="170" ry="9" fill="#000" opacity=".18"/>
+<g transform="translate(20 216) scale(.76)">${loafer({up:"#9a6a3f",sole:"#2a211b"})}</g>`;
+
+/* anatomy */
+const pins=[[160,132],[262,172],[200,232],[470,246],[330,292]];
+$("#anatShoe").innerHTML=`<ellipse cx="320" cy="302" rx="250" ry="12" fill="#1f3119" opacity=".25"/><g transform="translate(10 50)">${sneaker({up:"#f4ede3",toe:"#ffffff",panel:"#e9ddcc",heel:"#2f4a2b",mid:"#faf7f2",out:"#94AE89",lace:"#16240f",stitch:"#94AE89"})}</g>`+
+pins.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="15" fill="#C0DA74" stroke="#2f4a2b" stroke-width="3"/><text x="${x}" y="${y+5}" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="15" fill="#16240f">${i+1}</text>`).join("");
+
+/* cta */
+$("#ctaArt").innerHTML=`
+<ellipse cx="380" cy="242" rx="180" ry="9" fill="#000" opacity=".16"/>
+<g transform="translate(150 62) scale(.72)">${sneaker({up:"#1d1915",toe:"#2a241e",panel:"#332c25",heel:"#b39268",mid:"#f6f1ea",out:"#1d1915",lace:"#e9ddcc",stitch:"#6b5d4d"})}</g>
+<ellipse cx="225" cy="321" rx="175" ry="9" fill="#000" opacity=".2"/>
+<g transform="translate(0 150) scale(.7)">${loafer({up:"#a87648",sole:"#2a211b"})}</g>`;
+
+/* values */
+const ic={
+comfort:'<path d="M6 21 C2.5 21 2 16 5.5 15 C5 9.5 11.5 8 13.5 11.5 C15 7.5 22.5 8 22.5 13.5 C26 13.5 26.5 21 22 21 Z"/>',
+quality:'<circle cx="14" cy="14" r="10"/><circle cx="14" cy="14" r="6.5" stroke-dasharray="2 2"/>',
+innovation:'<path d="M14 3 L16 11 L24 14 L16 17 L14 25 L12 17 L4 14 L12 11 Z"/>',
+style:'<path d="M8 5 H20 L25 11 L14 24 L3 11 Z M3 11 H25 M11 5 L9.5 11 L14 24 L18.5 11 L17 5"/>',
+care:'<path d="M14 23 C4 16 3 10 7 7 C10 5 13 7 14 9.5 C15 7 18 5 21 7 C25 10 24 16 14 23 Z"/>',
+value:'<path d="M4 13 V4 H13 L25 16 L16 25 Z"/><circle cx="9" cy="9" r="1.8"/>'};
+const V=[
+["comfort","Comfort","Every pair starts with how it feels. Cushioned, flexible and ready to wear from day one."],
+["quality","Quality","Honest materials and careful construction, checked pair by pair, so your shoes keep their shape."],
+["innovation","Innovation","We keep refining lasts, soles and linings to make each new collection better than the last."],
+["style","Style","Clean, confident design that feels current today and still looks right years from now."],
+["care","Customer satisfaction","From choosing a size to wearing them in, we're here to make sure you love your pair."],
+["value","Affordability","Premium feel at a fair price, because great shoes belong in every wardrobe."]];
+$("#valueGrid").innerHTML=V.map(([k,t,d])=>`<div class="v rv"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">${ic[k]}</svg><h3>${t}</h3><p>${d}</p></div>`).join("");
+
+/* comparison */
+const C=[
+["Comfort","Needs weeks to wear in","Comfortable from the first step"],
+["Footbed","Thin, flat insole","Contoured, cushioned footbed"],
+["Build","Glued, and gone in a season","Stitched and bonded to last"],
+["Design","Chases every passing trend","Designed to stay in style"],
+["Price","Premium look, premium price","Premium feel, honest price"]];
+$("#cmpRows").innerHTML=C.map(r=>`<div class="row" role="row">${r.map((c,i)=>`<div role="${i?"cell":"rowheader"}">${c}</div>`).join("")}</div>`).join("");
+
+/* nav */
+const nav=$("#nav");
+const onScroll=()=>nav.classList.toggle("solid",scrollY>40);
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+/* gentle reveal: content is always visible, it only drifts into place */
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!still&&"IntersectionObserver"in window){
+ const els=[...document.querySelectorAll(".rv")];
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+ els.forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add("pre");io.observe(el)}});
+}
+}
+</script>
+</body>
+</html>
